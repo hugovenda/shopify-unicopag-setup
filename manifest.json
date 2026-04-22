@@ -1,0 +1,12 @@
+{
+  "name": "shopify-unicopag-setup",
+  "version": "1.0.0",
+  "description": "End-to-end workflow to build a Shopify store AND plug it into UnicoPag's checkout + gateway (PIX/cartão/boleto). Covers UnicoPag account onboarding guidance (KYC manual, SLA 1-2 dias), Shopify theme + data bootstrap via shopify-theme-design methodology, Shopify Partner organization creation, Dev Dashboard app with Distribuição Personalizada (scopes: read/write_customers, read/write_orders, read/write_products, read/write_themes), OAuth handshake into UnicoPag dashboard (URL: app.unicopag.com.br/integrations/shopify), hosted checkout subdomain (seguro.{loja}.com.br via CNAME to b35243e61bf35313.vercel-dns-016.com with registrar-specific paths for Registro.br/GoDaddy/Hostinger/HostGator), dashboard personalization (payment methods PIX/cartão/boleto, parcelamento até 12x, desconto por método, gateway routing default-UnicoPag/multi-gateway, custom fields, CSS/script custom, thank-you page), auto-injected theme.liquid snippet for cart→checkout redirect, automatic product→offer sync, automatic webhook orchestration.",
+  "author": "Hugo Venda (CEO UnicoPag) + Claude",
+  "skills": [
+    {
+      "name": "shopify-unicopag-setup",
+      "path": "skills/SKILL.md"
+    }
+  ]
+}
